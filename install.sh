@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# MDS — Marechal Dual Screen v1.0.0 — Official 1-Click Binary Installer
+# MDS — Marechal Dual Screen v1.0.1 — Official 1-Click Binary Installer
 # Copyright (c) 2026 Marechal Dual Screen. All Rights Reserved.
 # Proprietary Closed-Source Software.
 set -euo pipefail
 
 REPO="TTVMarech4/marechal-dual-screen"
-VERSION="1.0.0"
+VERSION="1.0.1"
 ARCHIVE="mds-v${VERSION}-linux-x86_64.tar.gz"
 BASE_URL="https://github.com/${REPO}/releases/download/v${VERSION}"
 
